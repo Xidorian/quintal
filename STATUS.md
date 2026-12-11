@@ -27,9 +27,9 @@ Viana 196, Vila Real 48, Viseu 144.
 
 **Ranked after enrich: Algarve 549** (under 136 · fair 228 · over 183 · 2 unbanded); **Norte 2106**
 (under 608 · fair 881 · over 609 · 8 unbanded), 2105 located. 285 tests pass; publish gate clear;
-`origin/deploy` carries 3242 / 12998 rows and `short-term-007`. **Not verified live:** the app is
-private and neither browser was signed in to Streamlit, so the Reboot (needed — `rules.py`
-changed) and the pool-size check are open in NEXT.md.
+`origin/deploy` carries 3242 / 12998 rows and `short-term-007`. The app was asleep; Alexander woke
+it (a fresh process loads the new `rules.py`, so no Reboot) and read 549 / 2106 off the live page.
+Neither browser in-session had a Streamlit sign-in, so that check was his.
 
 **Step 0:** 16 new dismissals since 10-26, all Norte, all Malia on 10-28 (none Algarve): gone 4,
 seasonal 3, just_dont_like 9. One seasonal had its tell in the text — a Darque house let

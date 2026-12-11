@@ -7,9 +7,8 @@ the only unfinished build work.
 > ✅ **Pulled 2026-12-11** (both pools, both sites; off-cadence, 46 days after 10-26) and
 > published — `deploy` `43774e2`. Numbers in STATUS.md. Step 0 added `short-term-007`
 > (winter-to-spring lets).
-> - [ ] **Reboot the hosted app** (Manage app → ⋮ → Reboot) — this publish changed `rules.py`.
->       Then confirm the pool sizes on the live page: Algarve **549**, Norte **2106**. Not done
->       in-session: the app is private and neither browser was signed in to Streamlit.
+> - [x] **Live app confirmed** — Alexander woke it from sleep (a fresh process, so no Reboot
+>       needed) and read Algarve **549** / Norte **2106** off the live page, 2026-12-11.
 > - [ ] **Decide the cadence.** The weekly routine ended 10-26; this was a one-off pull.
 >
 > ✅ **Pulled 2026-10-26** (both pools, both sites — the last Monday on the cadence) and
