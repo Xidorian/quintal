@@ -7,6 +7,43 @@ search is expanding to **Porto + the Douro + the Minho** (Norte), optimising for
 dog-walkable greenery/nature/quiet and river-beach proximity rather than ocean beaches —
 kept as a **separate pool** (`data/listings-norte.jsonl`) so Algarve valuations stay clean.
 
+## Re-collection 2026-12-11 — both pools, published (`deploy` `43774e2`)
+Off-cadence, on request — 46 days after 10-26. Both pools, both sites, paged to the true end of
+every search; `suspect` was `none` on every page, the imovirtual filter held on every page, and
+idealista matched its `<h1>` total in all six districts.
+
+| | pulled | new | culled | cull coverage |
+|---|---|---|---|---|
+| Algarve · idealista | 657 / 657 | +232 | 252 (26 back) | 71.5% |
+| Algarve · imovirtual | 432 | +211 | — | — |
+| Norte · idealista | 2108 / 2108 | +1125 | 1119 (68 back) | 64.6% |
+| Norte · imovirtual | 2363 | +1130 | — | — |
+
+**About half of every pull was new** (vs ~15% on a 10-day gap) — the gap, not an artefact: the
+new imovirtual URLs have the same shape as the stored ones. **Liveness: 243 Algarve, 1187 Norte
+newly dead.** Stores: Algarve 2799 → **3242**, Norte 10743 → **12998**. Maintenance: descriptions
++204, photos +441 Algarve / +2237 Norte. District totals: Faro 657, Porto 1277, Braga 443,
+Viana 196, Vila Real 48, Viseu 144.
+
+**Ranked after enrich: Algarve 549** (under 136 · fair 228 · over 183 · 2 unbanded); **Norte 2106**
+(under 608 · fair 881 · over 609 · 8 unbanded), 2105 located. 285 tests pass; publish gate clear;
+`origin/deploy` carries 3242 / 12998 rows and `short-term-007`. **Not verified live:** the app is
+private and neither browser was signed in to Streamlit, so the Reboot (needed — `rules.py`
+changed) and the pool-size check are open in NEXT.md.
+
+**Step 0:** 16 new dismissals since 10-26, all Norte, all Malia on 10-28 (none Algarve): gone 4,
+seasonal 3, just_dont_like 9. One seasonal had its tell in the text — a Darque house let
+*"durante o inverno até à primavera"* — so `rules.py` gains **short-term-007**, anchored on
+*até/e à primavera* because bare *durante o inverno* also matches a Lordelo long let (*"salamandra
+para o conforto durante o inverno"*). Anchored: 1 Norte + 1 Algarve (Odeceixe), both winter lets,
+both verified as `rule:short-term-007` after enrich. `feedback block` took 7 (the 4 gone, the 2
+text-less seasonal, Darque); entry `5d35cf82c6` resolved, the rest stay open.
+
+**Run notes:** extract.js went in via `localStorage` (`q_src`) and a reusable imovirtual pager
+(`q_pager`, the 10-26 fetch+DOMParser recipe parametrised by districts × types) — all 12 imovirtual
+searches, 83 pages, in under a minute. The run paused after step 3 for a move and resumed at
+step 4; everything after collection is resumable, as the runbook says.
+
 ## Re-collection 2026-10-26 — both pools, published (`deploy` `2db6ab7`)
 The last Monday on the cadence; ten days after 10-16. Both pools, both sites, paged to the true
 end of every search; `suspect` was `none` on every page and the imovirtual filter held on every page.
