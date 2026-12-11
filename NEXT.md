@@ -4,6 +4,15 @@
 reading the 👎 notes (step 0 of RECOLLECT.md). Both pools are live; the Norte tail below is
 the only unfinished build work.
 
+> ⏸ **2026-12-11 pull paused after step 3** — steps 0–3 done for both pools (collected,
+> ingested, culled, descriptions/liveness/photos; Algarve enriched → 549 ranked). **Resume at
+> step 4:** the Norte enrich (exact call in RECOLLECT.md Gotchas, shell *without* `.env`), then
+> `pytest`, `scripts/publish.sh`, Reboot the hosted app (`rules.py` changed: short-term-007),
+> step 5 verify + STATUS.md entry. Numbers so far: Algarve idealista 657/657 +232, culled 252
+> (26 back, 71.5%); Algarve imovirtual 432 +211; Norte idealista 2108/2108 +1125, culled 1119
+> (68 back, 64.6%); Norte imovirtual 2363 +1130. Liveness gone: 243 Algarve, 1187 Norte.
+> Photos +441 / +2237; descriptions +204. Step 0: 16 Norte dismissals, 7 blocked, 5d35cf82c6 resolved.
+>
 > ✅ **Pulled 2026-10-26** (both pools, both sites — the last Monday on the cadence) and
 > published — `deploy` `2db6ab7`. Numbers in STATUS.md. Step 0 added `short-term-006` (weekly
 > lets). **The cadence ends here: decide whether to keep pulling weekly** (likely moved by now).
