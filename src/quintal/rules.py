@@ -168,6 +168,17 @@ RULES: list[Rule] = [
         "13 new, mostly wrong. Anchored: 6 Algarve (4 new, all weekly lets) + 2 Norte (1 new, "
         "'posso alugar à semana ou ao mês')",
     ),
+    Rule(
+        id="short-term-007",
+        attribute="short_term",
+        verdict="yes",
+        pattern=r"durante o inverno (?:ate|e) a primavera",
+        source="feedback entry 5d35cf82c6 — Malia, 2026-10-28",
+        added="2026-12-11",
+        note="a winter-to-spring let; anchored on 'até/e à primavera' because bare 'durante o "
+        "inverno' matches 'salamandra para o conforto durante o inverno' (a Lordelo long let). "
+        "Anchored: 1 Norte (Darque) + 1 Algarve (Odeceixe), both new, both winter lets",
+    ),
 ]
 
 
